@@ -1,0 +1,18 @@
+[project]
+name = "qc_engine"
+version = "0.1.0"
+description = "MRI Quality Control Engine"
+authors = [{ name="Filima Patrick" }]
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    "click",
+]
+
+[project.scripts]
+qc = "qc_engine.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
